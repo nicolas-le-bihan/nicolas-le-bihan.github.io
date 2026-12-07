@@ -10,9 +10,12 @@ nav: true
 
 [//]: Organize your courses by years, topics, or universities, however you like!
 
+__Roman WILD__ [2026-]
+  - Subject: "*__Analyse géométrique d'images PolInSAR multi-temporelles__*"
+  - co-supervisors: Ammar Mian (LISTIC, Annecy) and Pierre-Olivier Amblard (Gipsa-lab, Grenoble)
+
 + __Grégoire DOAT__ [2025-]
-  - Subject: "*__Une approche géométrique en traitement du signal bivarié pour l'analyse de la polarisation des
-ondes gravitationnelles__*"
+  - Subject: "*__Une approche géométrique en traitement du signal bivarié pour l'analyse de la polarisation des ondes gravitationnelles__*"
   - co-supervisor: Éric Chassande-Mottin (APC, Paris)
    
 ___   
